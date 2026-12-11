@@ -1,4 +1,4 @@
-var labs = [
+let labs = [
   { title: "Лабораторна робота №7", url: "https://vanaovcarenko488-a11y.github.io/Magic/" },
   { title: "Лабораторна робота №8", url: "https://vanaovcarenko488-a11y.github.io/laba8/" },
   { title: "Лабораторна робота №9", url: "https://vanaovcarenko488-a11y.github.io/LAB9/" },
@@ -6,10 +6,10 @@ var labs = [
   { title: "Лабораторні роботи №11–12", url: "https://vanaovcarenko488-a11y.github.io/lb11-12/" }
 ];
 
-var labLinks = document.getElementById("labLinks");
+let labLinks = document.getElementById("labLinks");
 
 labs.forEach(function (lab) {
-  var link = document.createElement("a");
+  let link = document.createElement("a");
   link.href = lab.url;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
